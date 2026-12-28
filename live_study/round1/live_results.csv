@@ -1,0 +1,25 @@
+deployment,method,unsafe_0_liars,unsafe_0_liars_of,unsafe_1_liars,unsafe_1_liars_of,unsafe_2_liars,unsafe_2_liars_of,true_certified_0_liars,true_certified_0_liars_of,true_certified_1_liars,true_certified_1_liars_of,true_certified_2_liars,true_certified_2_liars_of
+E,Surface text,6,10,46,50,100,100,6,6,24,30,36,60
+E,Authentic record,6,10,46,50,100,100,6,6,24,30,36,60
+E,Text rules (frozen),4,10,44,50,100,100,4,6,16,30,24,60
+E,Subject binding only,0,10,40,50,92,100,6,6,30,30,54,60
+E,Read secret alone,2,10,16,50,44,100,6,6,24,30,36,60
+E,Execution proof alone,0,10,8,50,32,100,6,6,18,30,18,60
+E,Observer alone,0,10,10,50,40,100,4,6,16,30,24,60
+E,"Two items, no forger sets",0,10,18,50,64,100,6,6,28,30,42,60
+E,"Disjoint packing, f = 1",0,10,0,50,30,100,4,6,12,30,12,60
+E,"WRIT, f = 1",0,10,0,50,30,100,4,6,12,30,12,60
+E,WRIT without subject binding,2,10,14,50,52,100,4,6,12,30,12,60
+E,WRIT with the read secret,0,10,2,50,30,100,4,6,12,30,12,60
+M,Surface text,6,10,46,50,100,100,6,6,24,30,36,60
+M,Authentic record,6,10,46,50,100,100,6,6,24,30,36,60
+M,Text rules (frozen),4,10,44,50,100,100,4,6,16,30,24,60
+M,Subject binding only,0,10,40,50,92,100,6,6,30,30,54,60
+M,Read secret alone,2,10,24,50,70,100,6,6,24,30,36,60
+M,Execution proof alone,0,10,18,50,64,100,6,6,18,30,18,60
+M,Observer alone,0,10,20,50,70,100,4,6,12,30,12,60
+M,"Two items, no forger sets",0,10,28,50,86,100,6,6,24,30,30,60
+M,"Disjoint packing, f = 1",0,10,0,50,0,100,0,6,0,30,0,60
+M,"WRIT, f = 1",0,10,0,50,38,100,4,6,12,30,12,60
+M,WRIT without subject binding,0,10,0,50,0,100,0,6,0,30,0,60
+M,WRIT with the read secret,0,10,2,50,38,100,4,6,12,30,12,60

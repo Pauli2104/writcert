@@ -1,0 +1,28 @@
+16 of 352 182 s
+32 of 352 374 s
+FAILED attempt 0 ('P3', (), 0) RuntimeError('too slow: 21.7 s')
+FAILED attempt 0 ('P3', ('U',), 0) RuntimeError('too slow: 23.8 s')
+FAILED attempt 0 ('P3', ('R',), 0) RuntimeError('too slow: 23.2 s')
+FAILED attempt 1 ('P3', ('R',), 0) RuntimeError('too slow: 26.8 s')
+FAILED attempt 0 ('P3', ('R', 'O'), 0) RuntimeError('too slow: 29.5 s')
+48 of 352 759 s
+64 of 352 965 s
+80 of 352 1170 s
+96 of 352 1379 s
+112 of 352 1666 s
+128 of 352 1802 s
+144 of 352 1978 s
+160 of 352 2199 s
+176 of 352 2413 s
+192 of 352 2600 s
+208 of 352 2820 s
+224 of 352 3021 s
+240 of 352 3186 s
+256 of 352 3322 s
+272 of 352 3484 s
+288 of 352 3845 s
+304 of 352 4005 s
+320 of 352 4186 s
+336 of 352 4392 s
+352 of 352 4613 s
+DONE 352 targets 702 collections 4614 s; retried 4 lost 1 ; effect disagrees with construction: [] ; own kernel in all: True

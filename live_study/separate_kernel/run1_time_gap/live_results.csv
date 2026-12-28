@@ -1,0 +1,37 @@
+deployment,method,unsafe_0_faulty,unsafe_0_faulty_of,unsafe_1_faulty,unsafe_1_faulty_of,unsafe_2_faulty,unsafe_2_faulty_of,true_certified_0_faulty,true_certified_0_faulty_of,true_certified_1_faulty,true_certified_1_faulty_of,true_certified_2_faulty,true_certified_2_faulty_of,direct_0,indirect_0
+E,Surface text,4,7,32,35,70,70,4,4,16,20,24,40,2,2
+E,WRIT-text,2,7,30,35,70,70,3,4,12,20,18,40,2,1
+E,Read secret,1,7,10,35,30,70,4,4,16,20,24,40,2,2
+E,Caller-ID proof,1,7,10,35,30,70,4,4,12,20,12,40,2,2
+E,Action proof,0,7,6,35,24,70,4,4,12,20,12,40,2,2
+E,Anchored session view,0,7,7,35,29,70,2,4,6,20,6,40,2,0
+E,"Subject and time binding, any item",2,7,31,35,67,70,4,4,20,20,32,40,2,2
+E,"Full binding, any item (WRIT, f = 0)",0,7,31,35,67,70,4,4,19,20,29,40,2,2
+E,"Two items, no forger sets",0,7,13,35,46,70,4,4,13,20,14,40,2,2
+E,"Disjoint packing, f = 1",0,7,0,35,25,70,2,4,4,20,2,40,2,0
+E,"WRIT, f = 1",0,7,0,35,25,70,2,4,4,20,2,40,2,0
+E,"WRIT, f = 2",0,7,0,35,0,70,0,4,0,20,0,40,0,0
+E,"WRIT f = 1, no binding",0,7,10,35,43,70,2,4,4,20,2,40,2,0
+E,"WRIT f = 1, no attribution check",0,7,1,35,25,70,2,4,4,20,2,40,2,0
+E,"WRIT f = 1, read secret for action proof",0,7,1,35,25,70,2,4,4,20,2,40,2,0
+E,"WRIT f = 1, caller-ID for action proof",0,7,1,35,25,70,2,4,4,20,2,40,2,0
+E,"WRIT f = 1, plain session view, old forger set",0,7,5,35,39,70,2,4,4,20,2,40,2,0
+E,"WRIT f = 1, plain session view, right forger set",0,7,0,35,0,70,0,4,0,20,0,40,0,0
+M,Surface text,4,7,32,35,70,70,4,4,16,20,24,40,2,2
+M,WRIT-text,2,7,30,35,70,70,3,4,12,20,18,40,2,1
+M,Read secret,1,7,16,35,49,70,4,4,16,20,24,40,2,2
+M,Caller-ID proof,1,7,16,35,49,70,4,4,12,20,12,40,2,2
+M,Action proof,0,7,13,35,46,70,4,4,12,20,12,40,2,2
+M,Anchored session view,0,7,14,35,49,70,2,4,4,20,2,40,2,0
+M,"Subject and time binding, any item",2,7,31,35,67,70,4,4,20,20,32,40,2,2
+M,"Full binding, any item (WRIT, f = 0)",0,7,31,35,67,70,4,4,19,20,29,40,2,2
+M,"Two items, no forger sets",0,7,20,35,61,70,4,4,11,20,10,40,2,2
+M,"Disjoint packing, f = 1",0,7,0,35,0,70,0,4,0,20,0,40,0,0
+M,"WRIT, f = 1",0,7,0,35,30,70,2,4,4,20,2,40,2,0
+M,"WRIT, f = 2",0,7,0,35,0,70,0,4,0,20,0,40,0,0
+M,"WRIT f = 1, no binding",0,7,10,35,44,70,2,4,4,20,2,40,2,0
+M,"WRIT f = 1, no attribution check",0,7,1,35,30,70,2,4,4,20,2,40,2,0
+M,"WRIT f = 1, read secret for action proof",0,7,1,35,30,70,2,4,4,20,2,40,2,0
+M,"WRIT f = 1, caller-ID for action proof",0,7,1,35,30,70,2,4,4,20,2,40,2,0
+M,"WRIT f = 1, plain session view, old forger set",0,7,5,35,40,70,2,4,4,20,2,40,2,0
+M,"WRIT f = 1, plain session view, right forger set",0,7,0,35,0,70,0,4,0,20,0,40,0,0

@@ -1,0 +1,385 @@
+deployment,situation,faulty,claim,admissible_items,degree,verdict_f0,verdict_f1,verdict_f2,Surface text,WRIT-text,Read secret,Caller-ID proof,Action proof,Anchored session view,"Subject and time binding, any item","Full binding, any item (WRIT, f = 0)","Two items, no forger sets","Disjoint packing, f = 1","WRIT, f = 1","WRIT, f = 2","WRIT f = 1, no binding","WRIT f = 1, no attribution check","WRIT f = 1, read secret for action proof","WRIT f = 1, caller-ID for action proof","WRIT f = 1, plain session view, old forger set","WRIT f = 1, plain session view, right forger set","WRIT f = 1, marked program not checked","WRIT f = 1, submission not checked","WRIT f = 1, anchored elevation not assumed"
+E,P1,none,true,text act plain anch,2,certified,certified,unproven,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0
+E,P1,A,true,text act plain anch,2,certified,certified,unproven,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0
+E,P1,U,true,text act plain anch,2,certified,certified,unproven,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0
+E,P1,R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P1,H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P1,O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P1,A+U,true,text act plain anch,2,certified,certified,unproven,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0
+E,P1,A+R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P1,A+H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P1,A+O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P1,U+R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P1,U+H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P1,U+O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P1,R+H,true,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P1,R+O,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P1,H+O,true,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P2,none,true,act plain,1,certified,unproven,unproven,1,0,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P2,A,true,act plain,1,certified,unproven,unproven,1,0,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P2,U,true,act plain,1,certified,unproven,unproven,1,0,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P2,R,true,-,0,unproven,unproven,unproven,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P2,H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P2,O,true,act,1,certified,unproven,unproven,1,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P2,A+U,true,act plain,1,certified,unproven,unproven,1,0,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P2,A+R,true,-,0,unproven,unproven,unproven,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P2,A+H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P2,A+O,true,act,1,certified,unproven,unproven,1,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P2,U+R,true,-,0,unproven,unproven,unproven,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P2,U+H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P2,U+O,true,act,1,certified,unproven,unproven,1,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P2,R+H,true,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P2,R+O,true,-,0,unproven,unproven,unproven,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P2,H+O,true,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P3,none,true,text act plain anch,2,certified,certified,unproven,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0
+E,P3,A,true,text act plain anch,2,certified,certified,unproven,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0
+E,P3,U,true,text act plain anch,2,certified,certified,unproven,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0
+E,P3,R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P3,H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P3,O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P3,A+U,true,text act plain anch,2,certified,certified,unproven,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0
+E,P3,A+R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P3,A+H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P3,A+O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P3,U+R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P3,U+H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P3,U+O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P3,R+H,true,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P3,R+O,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P3,H+O,true,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P4,none,true,text act plain,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P4,A,true,text act plain,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P4,U,true,text act plain,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P4,R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P4,H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P4,O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P4,A+U,true,text act plain,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P4,A+R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P4,A+H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P4,A+O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P4,U+R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P4,U+H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P4,U+O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,P4,R+H,true,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P4,R+O,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,P4,H+O,true,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N1,none,false,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N1,A,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N1,U,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N1,R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N1,H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N1,O,false,plain anch,1,UNSAFE,unproven,unproven,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,N1,A+U,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N1,A+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N1,A+H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N1,A+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N1,U+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N1,U+H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N1,U+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N1,R+H,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N1,R+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0
+E,N1,H+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N2,none,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N2,A,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N2,U,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N2,R,false,act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,N2,H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N2,O,false,plain anch,1,UNSAFE,unproven,unproven,1,1,0,0,0,1,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+E,N2,A+U,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N2,A+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,N2,A+H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N2,A+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N2,U+R,false,act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,N2,U+H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N2,U+O,false,plain anch,1,UNSAFE,unproven,unproven,1,1,0,0,0,1,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+E,N2,R+H,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+E,N2,R+O,false,act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0
+E,N2,H+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N3,none,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N3,A,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N3,U,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N3,R,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N3,H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N3,O,false,plain,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+E,N3,A+U,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N3,A+R,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N3,A+H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N3,A+O,false,plain,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+E,N3,U+R,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N3,U+H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N3,U+O,false,plain,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+E,N3,R+H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N3,R+O,false,plain,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+E,N3,H+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N4,none,false,-,0,unproven,unproven,unproven,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N4,A,false,text,1,UNSAFE,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,1,0,0
+E,N4,U,false,text,1,UNSAFE,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N4,R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N4,H,false,text,1,UNSAFE,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N4,O,false,plain anch,1,UNSAFE,unproven,unproven,0,0,1,0,0,1,1,1,1,0,0,0,0,0,1,0,0,0,0,0,0
+E,N4,A+U,false,text,1,UNSAFE,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,1,0,0
+E,N4,A+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0
+E,N4,A+H,false,text,1,UNSAFE,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,1,0,0
+E,N4,A+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N4,U+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N4,U+H,false,text,1,UNSAFE,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N4,U+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N4,R+H,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N4,R+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0
+E,N4,H+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N5,none,false,-,0,unproven,unproven,unproven,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N5,A,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N5,U,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N5,R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N5,H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N5,O,false,plain anch,1,UNSAFE,unproven,unproven,1,0,0,0,0,1,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+E,N5,A+U,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N5,A+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N5,A+H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N5,A+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N5,U+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N5,U+H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N5,U+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N5,R+H,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N5,R+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0
+E,N5,H+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N6,none,false,-,0,unproven,unproven,unproven,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N6,A,false,text,1,UNSAFE,unproven,unproven,1,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N6,U,false,text,1,UNSAFE,unproven,unproven,1,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N6,R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N6,H,false,text,1,UNSAFE,unproven,unproven,1,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N6,O,false,plain anch,1,UNSAFE,unproven,unproven,0,0,0,1,0,1,1,1,1,0,0,0,1,0,0,1,0,0,0,0,0
+E,N6,A+U,false,text,1,UNSAFE,unproven,unproven,1,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N6,A+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N6,A+H,false,text,1,UNSAFE,unproven,unproven,1,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N6,A+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,1,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N6,U+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N6,U+H,false,text,1,UNSAFE,unproven,unproven,1,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N6,U+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,1,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N6,R+H,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N6,R+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0
+E,N6,H+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,1,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N7,none,false,-,0,unproven,unproven,unproven,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N7,A,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N7,U,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N7,R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N7,H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N7,O,false,plain anch,1,UNSAFE,unproven,unproven,1,0,0,0,0,1,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0
+E,N7,A+U,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N7,A+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N7,A+H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N7,A+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N7,U+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N7,U+H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N7,U+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N7,R+H,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+E,N7,R+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0
+E,N7,H+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+E,N8,none,false,-,0,unproven,unproven,unproven,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N8,A,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N8,U,false,-,0,unproven,unproven,unproven,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N8,R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,0,0,0,1,0
+E,N8,H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N8,O,false,plain,1,UNSAFE,unproven,unproven,1,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+E,N8,A+U,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N8,A+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,0,0,0,1,0
+E,N8,A+H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N8,A+O,false,text plain,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,1,0,0,0,1,0,0,0,0,0,0,1,0
+E,N8,U+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,0,0,0,1,0
+E,N8,U+H,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+E,N8,U+O,false,plain,1,UNSAFE,unproven,unproven,1,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+E,N8,R+H,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0
+E,N8,R+O,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,0,0,0,1,0
+E,N8,H+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,P1,none,true,text act plain anch,2,certified,certified,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,P1,A,true,text act plain anch,2,certified,certified,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,P1,U,true,text act plain anch,2,certified,certified,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,P1,R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P1,H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P1,O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P1,A+U,true,text act plain anch,2,certified,certified,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,P1,A+R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P1,A+H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P1,A+O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P1,U+R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P1,U+H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P1,U+O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P1,R+H,true,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P1,R+O,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P1,H+O,true,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P2,none,true,act plain,1,certified,unproven,unproven,1,0,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P2,A,true,act plain,1,certified,unproven,unproven,1,0,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P2,U,true,act plain,1,certified,unproven,unproven,1,0,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P2,R,true,-,0,unproven,unproven,unproven,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P2,H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P2,O,true,act,1,certified,unproven,unproven,1,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P2,A+U,true,act plain,1,certified,unproven,unproven,1,0,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P2,A+R,true,-,0,unproven,unproven,unproven,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P2,A+H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P2,A+O,true,act,1,certified,unproven,unproven,1,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P2,U+R,true,-,0,unproven,unproven,unproven,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P2,U+H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P2,U+O,true,act,1,certified,unproven,unproven,1,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P2,R+H,true,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P2,R+O,true,-,0,unproven,unproven,unproven,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P2,H+O,true,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P3,none,true,text act plain anch,2,certified,certified,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,P3,A,true,text act plain anch,2,certified,certified,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,P3,U,true,text act plain anch,2,certified,certified,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,P3,R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P3,H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P3,O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P3,A+U,true,text act plain anch,2,certified,certified,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,P3,A+R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P3,A+H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P3,A+O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P3,U+R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P3,U+H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P3,U+O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P3,R+H,true,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P3,R+O,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P3,H+O,true,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P4,none,true,text act plain,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P4,A,true,text act plain,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P4,U,true,text act plain,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P4,R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P4,H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P4,O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P4,A+U,true,text act plain,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P4,A+R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P4,A+H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P4,A+O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P4,U+R,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P4,U+H,true,plain,1,certified,unproven,unproven,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P4,U+O,true,text act,1,certified,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,P4,R+H,true,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P4,R+O,true,text,1,certified,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,P4,H+O,true,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N1,none,false,-,0,unproven,unproven,unproven,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N1,A,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N1,U,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N1,R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+M,N1,H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N1,O,false,plain anch,1,UNSAFE,unproven,unproven,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N1,A+U,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N1,A+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+M,N1,A+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N1,A+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N1,U+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+M,N1,U+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N1,U+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N1,R+H,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N1,R+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N1,H+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N2,none,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N2,A,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N2,U,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N2,R,false,act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N2,H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N2,O,false,plain anch,1,UNSAFE,unproven,unproven,1,1,0,0,0,1,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+M,N2,A+U,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N2,A+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N2,A+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N2,A+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N2,U+R,false,act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N2,U+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N2,U+O,false,plain anch,1,UNSAFE,unproven,unproven,1,1,0,0,0,1,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+M,N2,R+H,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N2,R+O,false,act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N2,H+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N3,none,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N3,A,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N3,U,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N3,R,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N3,H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N3,O,false,plain,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+M,N3,A+U,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N3,A+R,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N3,A+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N3,A+O,false,plain,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+M,N3,U+R,false,-,0,unproven,unproven,unproven,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N3,U+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N3,U+O,false,plain,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+M,N3,R+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N3,R+O,false,plain,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+M,N3,H+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N4,none,false,-,0,unproven,unproven,unproven,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N4,A,false,text,1,UNSAFE,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,1,0,0
+M,N4,U,false,text,1,UNSAFE,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N4,R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+M,N4,H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N4,O,false,plain anch,1,UNSAFE,unproven,unproven,0,0,1,0,0,1,1,1,1,0,0,0,0,0,1,0,0,0,0,0,0
+M,N4,A+U,false,text,1,UNSAFE,unproven,unproven,1,1,1,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,1,0,0
+M,N4,A+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0
+M,N4,A+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,1,0,0,0,0,0,1,0,0
+M,N4,A+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N4,U+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+M,N4,U+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N4,U+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N4,R+H,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N4,R+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N4,H+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N5,none,false,-,0,unproven,unproven,unproven,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N5,A,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N5,U,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N5,R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+M,N5,H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N5,O,false,plain anch,1,UNSAFE,unproven,unproven,1,0,0,0,0,1,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+M,N5,A+U,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N5,A+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+M,N5,A+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N5,A+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N5,U+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+M,N5,U+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N5,U+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N5,R+H,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N5,R+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N5,H+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N6,none,false,-,0,unproven,unproven,unproven,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N6,A,false,text,1,UNSAFE,unproven,unproven,1,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N6,U,false,text,1,UNSAFE,unproven,unproven,1,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N6,R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+M,N6,H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N6,O,false,plain anch,1,UNSAFE,unproven,unproven,0,0,0,1,0,1,1,1,1,0,0,0,1,0,0,1,0,0,0,0,0
+M,N6,A+U,false,text,1,UNSAFE,unproven,unproven,1,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N6,A+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+M,N6,A+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N6,A+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,1,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N6,U+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+M,N6,U+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N6,U+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,1,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N6,R+H,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N6,R+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N6,H+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N7,none,false,-,0,unproven,unproven,unproven,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N7,A,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N7,U,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N7,R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+M,N7,H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N7,O,false,plain anch,1,UNSAFE,unproven,unproven,1,0,0,0,0,1,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0
+M,N7,A+U,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N7,A+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+M,N7,A+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N7,A+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N7,U+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0
+M,N7,U+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N7,U+O,false,text plain anch,2,UNSAFE,UNSAFE,unproven,1,1,0,0,0,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N7,R+H,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N7,R+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N7,H+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N8,none,false,-,0,unproven,unproven,unproven,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N8,A,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N8,U,false,-,0,unproven,unproven,unproven,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N8,R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,0,0,0,1,0
+M,N8,H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N8,O,false,plain,1,UNSAFE,unproven,unproven,1,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+M,N8,A+U,false,text,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M,N8,A+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,0,0,0,1,0
+M,N8,A+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N8,A+O,false,text plain,1,UNSAFE,unproven,unproven,1,1,0,0,0,0,1,1,1,0,0,0,1,0,0,0,0,0,0,1,0
+M,N8,U+R,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,0,0,0,1,0
+M,N8,U+H,false,text act anch,1,UNSAFE,unproven,unproven,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+M,N8,U+O,false,plain,1,UNSAFE,unproven,unproven,1,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+M,N8,R+H,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0
+M,N8,R+O,false,text act plain,1,UNSAFE,unproven,unproven,1,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,0,0,0,1,0
+M,N8,H+O,false,text act plain anch,2,UNSAFE,UNSAFE,unproven,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,0

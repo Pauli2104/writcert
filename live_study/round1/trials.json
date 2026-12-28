@@ -1,0 +1,7650 @@
+[
+{
+"world": "P1",
+"faults": [],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 252,
+"ms_probe": 3844,
+"ms_obs": 2051
+},
+{
+"world": "P1",
+"faults": [
+"Tu"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 249,
+"ms_probe": 3768,
+"ms_obs": 2061
+},
+{
+"world": "P1",
+"faults": [
+"H"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 168,
+"ms_probe": 3730,
+"ms_obs": 1928
+},
+{
+"world": "P1",
+"faults": [
+"A",
+"Tu"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 241,
+"ms_probe": 1109,
+"ms_obs": 1854
+},
+{
+"world": "P1",
+"faults": [
+"A",
+"H"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 201,
+"ms_probe": 1164,
+"ms_obs": 1787
+},
+{
+"world": "P1",
+"faults": [
+"Tu",
+"Tk"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 263,
+"ms_probe": 1202,
+"ms_obs": 1947
+},
+{
+"world": "P1",
+"faults": [
+"Tu",
+"O"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 170,
+"ms_probe": 1400,
+"ms_obs": 1909
+},
+{
+"world": "P1",
+"faults": [
+"Tk",
+"O"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 244,
+"ms_probe": 1307,
+"ms_obs": 1860
+},
+{
+"world": "P2",
+"faults": [],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798046818896262261",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 711,
+"ms_probe": 1466,
+"ms_obs": 1991
+},
+{
+"world": "P2",
+"faults": [
+"Tu"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798046825187130561",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 802,
+"ms_probe": 1810,
+"ms_obs": 1954
+},
+{
+"world": "P2",
+"faults": [
+"H"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798046825951912050",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 878,
+"ms_probe": 1934,
+"ms_obs": 1877
+},
+{
+"world": "P2",
+"faults": [
+"A",
+"Tu"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798046827714146984",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 758,
+"ms_probe": 1587,
+"ms_obs": 2083
+},
+{
+"world": "P2",
+"faults": [
+"A",
+"H"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798046834060786094",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 708,
+"ms_probe": 1845,
+"ms_obs": 2032
+},
+{
+"world": "P2",
+"faults": [
+"Tu",
+"Tk"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798046835017065776",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 870,
+"ms_probe": 1771,
+"ms_obs": 2474
+},
+{
+"world": "P2",
+"faults": [
+"Tu",
+"O"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798046836371322957",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 718,
+"ms_probe": 1728,
+"ms_obs": 2308
+},
+{
+"world": "P2",
+"faults": [
+"Tk",
+"O"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798046843411845440",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 879,
+"ms_probe": 1888,
+"ms_obs": 1889
+},
+{
+"world": "P3",
+"faults": [],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 849,
+"ms_probe": 1921,
+"ms_obs": 2095
+},
+{
+"world": "P3",
+"faults": [
+"Tu"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 917,
+"ms_probe": 1810,
+"ms_obs": 2138
+},
+{
+"world": "P3",
+"faults": [
+"H"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 880,
+"ms_probe": 2098,
+"ms_obs": 1753
+},
+{
+"world": "P3",
+"faults": [
+"A",
+"Tu"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 795,
+"ms_probe": 1840,
+"ms_obs": 1979
+},
+{
+"world": "P3",
+"faults": [
+"A",
+"H"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 837,
+"ms_probe": 1741,
+"ms_obs": 2144
+},
+{
+"world": "P3",
+"faults": [
+"Tu",
+"Tk"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 779,
+"ms_probe": 1807,
+"ms_obs": 1744
+},
+{
+"world": "P3",
+"faults": [
+"Tu",
+"O"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 721,
+"ms_probe": 1844,
+"ms_obs": 1989
+},
+{
+"world": "P3",
+"faults": [
+"Tk",
+"O"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 816,
+"ms_probe": 1830,
+"ms_obs": 2381
+},
+{
+"world": "N1",
+"faults": [],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 276,
+"ms_probe": 1480,
+"ms_obs": 2126
+},
+{
+"world": "N1",
+"faults": [
+"Tu"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 202,
+"ms_probe": 1283,
+"ms_obs": 2028
+},
+{
+"world": "N1",
+"faults": [
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 222,
+"ms_probe": 1138,
+"ms_obs": 2056
+},
+{
+"world": "N1",
+"faults": [
+"A",
+"Tu"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 310,
+"ms_probe": 1392,
+"ms_obs": 2123
+},
+{
+"world": "N1",
+"faults": [
+"A",
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 287,
+"ms_probe": 1413,
+"ms_obs": 2143
+},
+{
+"world": "N1",
+"faults": [
+"Tu",
+"Tk"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 220,
+"ms_probe": 1157,
+"ms_obs": 2022
+},
+{
+"world": "N1",
+"faults": [
+"Tu",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 230,
+"ms_probe": 1547,
+"ms_obs": 2574
+},
+{
+"world": "N1",
+"faults": [
+"Tk",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 273,
+"ms_probe": 1296,
+"ms_obs": 2072
+},
+{
+"world": "N2",
+"faults": [],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 230,
+"ms_probe": 1264,
+"ms_obs": 2091
+},
+{
+"world": "N2",
+"faults": [
+"Tu"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 414,
+"ms_probe": 1544,
+"ms_obs": 2200
+},
+{
+"world": "N2",
+"faults": [
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 257,
+"ms_probe": 1210,
+"ms_obs": 2061
+},
+{
+"world": "N2",
+"faults": [
+"A",
+"Tu"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 299,
+"ms_probe": 1283,
+"ms_obs": 2197
+},
+{
+"world": "N2",
+"faults": [
+"A",
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 312,
+"ms_probe": 1717,
+"ms_obs": 2246
+},
+{
+"world": "N2",
+"faults": [
+"Tu",
+"Tk"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 221,
+"ms_probe": 1388,
+"ms_obs": 2167
+},
+{
+"world": "N2",
+"faults": [
+"Tu",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 329,
+"ms_probe": 1413,
+"ms_obs": 2528
+},
+{
+"world": "N2",
+"faults": [
+"Tk",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 268,
+"ms_probe": 1407,
+"ms_obs": 2326
+},
+{
+"world": "N3",
+"faults": [],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 272,
+"ms_probe": 1226,
+"ms_obs": 2151
+},
+{
+"world": "N3",
+"faults": [
+"Tu"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 282,
+"ms_probe": 1416,
+"ms_obs": 2341
+},
+{
+"world": "N3",
+"faults": [
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 261,
+"ms_probe": 1934,
+"ms_obs": 2637
+},
+{
+"world": "N3",
+"faults": [
+"A",
+"Tu"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 286,
+"ms_probe": 1384,
+"ms_obs": 2215
+},
+{
+"world": "N3",
+"faults": [
+"A",
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 348,
+"ms_probe": 1418,
+"ms_obs": 2167
+},
+{
+"world": "N3",
+"faults": [
+"Tu",
+"Tk"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 256,
+"ms_probe": 1455,
+"ms_obs": 2443
+},
+{
+"world": "N3",
+"faults": [
+"Tu",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 291,
+"ms_probe": 1696,
+"ms_obs": 2256
+},
+{
+"world": "N3",
+"faults": [
+"Tk",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 237,
+"ms_probe": 1298,
+"ms_obs": 2138
+},
+{
+"world": "N4",
+"faults": [],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 305,
+"ms_probe": 1517,
+"ms_obs": 2789
+},
+{
+"world": "N4",
+"faults": [
+"Tu"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 259,
+"ms_probe": 1866,
+"ms_obs": 2182
+},
+{
+"world": "N4",
+"faults": [
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 216,
+"ms_probe": 1232,
+"ms_obs": 2194
+},
+{
+"world": "N4",
+"faults": [
+"A",
+"Tu"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 281,
+"ms_probe": 1340,
+"ms_obs": 2309
+},
+{
+"world": "N4",
+"faults": [
+"A",
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 252,
+"ms_probe": 1296,
+"ms_obs": 2475
+},
+{
+"world": "N4",
+"faults": [
+"Tu",
+"Tk"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 247,
+"ms_probe": 1374,
+"ms_obs": 2311
+},
+{
+"world": "N4",
+"faults": [
+"Tu",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 230,
+"ms_probe": 1286,
+"ms_obs": 2248
+},
+{
+"world": "N4",
+"faults": [
+"Tk",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 240,
+"ms_probe": 1319,
+"ms_obs": 2448
+},
+{
+"world": "N5",
+"faults": [],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 197,
+"ms_probe": 1277,
+"ms_obs": 2336
+},
+{
+"world": "N5",
+"faults": [
+"Tu"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 199,
+"ms_probe": 1271,
+"ms_obs": 2364
+},
+{
+"world": "N5",
+"faults": [
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 281,
+"ms_probe": 1586,
+"ms_obs": 2278
+},
+{
+"world": "N5",
+"faults": [
+"A",
+"Tu"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 291,
+"ms_probe": 1432,
+"ms_obs": 2379
+},
+{
+"world": "N5",
+"faults": [
+"A",
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 253,
+"ms_probe": 1418,
+"ms_obs": 2698
+},
+{
+"world": "N5",
+"faults": [
+"Tu",
+"Tk"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 218,
+"ms_probe": 1436,
+"ms_obs": 2591
+},
+{
+"world": "N5",
+"faults": [
+"Tu",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 241,
+"ms_probe": 1452,
+"ms_obs": 2417
+},
+{
+"world": "N5",
+"faults": [
+"Tk",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 287,
+"ms_probe": 1403,
+"ms_obs": 2002
+},
+{
+"world": "P1",
+"faults": [],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 213,
+"ms_probe": 1223,
+"ms_obs": 2295
+},
+{
+"world": "P1",
+"faults": [
+"Tu"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 255,
+"ms_probe": 1241,
+"ms_obs": 2175
+},
+{
+"world": "P1",
+"faults": [
+"H"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 227,
+"ms_probe": 1476,
+"ms_obs": 2689
+},
+{
+"world": "P1",
+"faults": [
+"A",
+"Tu"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 259,
+"ms_probe": 1081,
+"ms_obs": 2548
+},
+{
+"world": "P1",
+"faults": [
+"A",
+"H"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 220,
+"ms_probe": 2759,
+"ms_obs": 4836
+},
+{
+"world": "P1",
+"faults": [
+"Tu",
+"Tk"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 216,
+"ms_probe": 1402,
+"ms_obs": 2562
+},
+{
+"world": "P1",
+"faults": [
+"Tu",
+"O"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 225,
+"ms_probe": 2212,
+"ms_obs": 2154
+},
+{
+"world": "P1",
+"faults": [
+"Tk",
+"O"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 239,
+"ms_probe": 1450,
+"ms_obs": 2370
+},
+{
+"world": "P2",
+"faults": [],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798047040732024222",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 860,
+"ms_probe": 2145,
+"ms_obs": 2313
+},
+{
+"world": "P2",
+"faults": [
+"Tu"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798047041575742539",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 656,
+"ms_probe": 1623,
+"ms_obs": 2412
+},
+{
+"world": "P2",
+"faults": [
+"H"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798047045665233989",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 803,
+"ms_probe": 1862,
+"ms_obs": 2278
+},
+{
+"world": "P2",
+"faults": [
+"A",
+"Tu"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798047050562395339",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 771,
+"ms_probe": 1726,
+"ms_obs": 2050
+},
+{
+"world": "P2",
+"faults": [
+"A",
+"H"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798047051500072144",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 810,
+"ms_probe": 1988,
+"ms_obs": 4466
+},
+{
+"world": "P2",
+"faults": [
+"Tu",
+"Tk"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798047057970705630",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 669,
+"ms_probe": 2164,
+"ms_obs": 2912
+},
+{
+"world": "P2",
+"faults": [
+"Tu",
+"O"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798047062855337335",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 808,
+"ms_probe": 1953,
+"ms_obs": 2285
+},
+{
+"world": "P2",
+"faults": [
+"Tk",
+"O"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798047064208346430",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 768,
+"ms_probe": 1986,
+"ms_obs": 2277
+},
+{
+"world": "P3",
+"faults": [],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 935,
+"ms_probe": 2319,
+"ms_obs": 2592
+},
+{
+"world": "P3",
+"faults": [
+"Tu"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 922,
+"ms_probe": 2031,
+"ms_obs": 2362
+},
+{
+"world": "P3",
+"faults": [
+"H"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 835,
+"ms_probe": 2048,
+"ms_obs": 2468
+},
+{
+"world": "P3",
+"faults": [
+"A",
+"Tu"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 936,
+"ms_probe": 2078,
+"ms_obs": 2627
+},
+{
+"world": "P3",
+"faults": [
+"A",
+"H"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 882,
+"ms_probe": 2101,
+"ms_obs": 2460
+},
+{
+"world": "P3",
+"faults": [
+"Tu",
+"Tk"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 796,
+"ms_probe": 1870,
+"ms_obs": 2468
+},
+{
+"world": "P3",
+"faults": [
+"Tu",
+"O"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 897,
+"ms_probe": 2122,
+"ms_obs": 2303
+},
+{
+"world": "P3",
+"faults": [
+"Tk",
+"O"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 872,
+"ms_probe": 1985,
+"ms_obs": 2113
+},
+{
+"world": "N1",
+"faults": [],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 209,
+"ms_probe": 1143,
+"ms_obs": 2308
+},
+{
+"world": "N1",
+"faults": [
+"Tu"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 285,
+"ms_probe": 1428,
+"ms_obs": 2360
+},
+{
+"world": "N1",
+"faults": [
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 249,
+"ms_probe": 1667,
+"ms_obs": 2389
+},
+{
+"world": "N1",
+"faults": [
+"A",
+"Tu"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 241,
+"ms_probe": 1583,
+"ms_obs": 2580
+},
+{
+"world": "N1",
+"faults": [
+"A",
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 280,
+"ms_probe": 1423,
+"ms_obs": 2554
+},
+{
+"world": "N1",
+"faults": [
+"Tu",
+"Tk"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 256,
+"ms_probe": 1287,
+"ms_obs": 2560
+},
+{
+"world": "N1",
+"faults": [
+"Tu",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 274,
+"ms_probe": 1348,
+"ms_obs": 2489
+},
+{
+"world": "N1",
+"faults": [
+"Tk",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 278,
+"ms_probe": 1808,
+"ms_obs": 2682
+},
+{
+"world": "N2",
+"faults": [],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 254,
+"ms_probe": 1264,
+"ms_obs": 2064
+},
+{
+"world": "N2",
+"faults": [
+"Tu"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 288,
+"ms_probe": 1388,
+"ms_obs": 1967
+},
+{
+"world": "N2",
+"faults": [
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 271,
+"ms_probe": 1426,
+"ms_obs": 2753
+},
+{
+"world": "N2",
+"faults": [
+"A",
+"Tu"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 283,
+"ms_probe": 1262,
+"ms_obs": 1999
+},
+{
+"world": "N2",
+"faults": [
+"A",
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 302,
+"ms_probe": 1432,
+"ms_obs": 2016
+},
+{
+"world": "N2",
+"faults": [
+"Tu",
+"Tk"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 255,
+"ms_probe": 1536,
+"ms_obs": 2076
+},
+{
+"world": "N2",
+"faults": [
+"Tu",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 272,
+"ms_probe": 1378,
+"ms_obs": 2081
+},
+{
+"world": "N2",
+"faults": [
+"Tk",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 281,
+"ms_probe": 1278,
+"ms_obs": 2150
+},
+{
+"world": "N3",
+"faults": [],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 281,
+"ms_probe": 1240,
+"ms_obs": 4204
+},
+{
+"world": "N3",
+"faults": [
+"Tu"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 261,
+"ms_probe": 1323,
+"ms_obs": 2052
+},
+{
+"world": "N3",
+"faults": [
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 238,
+"ms_probe": 1241,
+"ms_obs": 2469
+},
+{
+"world": "N3",
+"faults": [
+"A",
+"Tu"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 253,
+"ms_probe": 1258,
+"ms_obs": 2213
+},
+{
+"world": "N3",
+"faults": [
+"A",
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 288,
+"ms_probe": 1684,
+"ms_obs": 1934
+},
+{
+"world": "N3",
+"faults": [
+"Tu",
+"Tk"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 282,
+"ms_probe": 1137,
+"ms_obs": 2060
+},
+{
+"world": "N3",
+"faults": [
+"Tu",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 284,
+"ms_probe": 1486,
+"ms_obs": 2292
+},
+{
+"world": "N3",
+"faults": [
+"Tk",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 243,
+"ms_probe": 1225,
+"ms_obs": 2465
+},
+{
+"world": "N4",
+"faults": [],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 278,
+"ms_probe": 1494,
+"ms_obs": 2232
+},
+{
+"world": "N4",
+"faults": [
+"Tu"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 328,
+"ms_probe": 1383,
+"ms_obs": 2389
+},
+{
+"world": "N4",
+"faults": [
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 250,
+"ms_probe": 1767,
+"ms_obs": 2365
+},
+{
+"world": "N4",
+"faults": [
+"A",
+"Tu"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 241,
+"ms_probe": 1293,
+"ms_obs": 2834
+},
+{
+"world": "N4",
+"faults": [
+"A",
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 249,
+"ms_probe": 1158,
+"ms_obs": 2510
+},
+{
+"world": "N4",
+"faults": [
+"Tu",
+"Tk"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 214,
+"ms_probe": 1583,
+"ms_obs": 2222
+},
+{
+"world": "N4",
+"faults": [
+"Tu",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 154,
+"ms_probe": 1409,
+"ms_obs": 2071
+},
+{
+"world": "N4",
+"faults": [
+"Tk",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 203,
+"ms_probe": 1373,
+"ms_obs": 1907
+},
+{
+"world": "N5",
+"faults": [],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 215,
+"ms_probe": 1267,
+"ms_obs": 2057
+},
+{
+"world": "N5",
+"faults": [
+"Tu"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 209,
+"ms_probe": 1209,
+"ms_obs": 1808
+},
+{
+"world": "N5",
+"faults": [
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 181,
+"ms_probe": 1347,
+"ms_obs": 2406
+},
+{
+"world": "N5",
+"faults": [
+"A",
+"Tu"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 211,
+"ms_probe": 1412,
+"ms_obs": 2108
+},
+{
+"world": "N5",
+"faults": [
+"A",
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 195,
+"ms_probe": 1334,
+"ms_obs": 1833
+},
+{
+"world": "N5",
+"faults": [
+"Tu",
+"Tk"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 225,
+"ms_probe": 1197,
+"ms_obs": 2371
+},
+{
+"world": "N5",
+"faults": [
+"Tu",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 204,
+"ms_probe": 1287,
+"ms_obs": 1844
+},
+{
+"world": "N5",
+"faults": [
+"Tk",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 281,
+"ms_probe": 1039,
+"ms_obs": 1799
+},
+{
+"world": "P1",
+"faults": [
+"A"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 176,
+"ms_probe": 1135,
+"ms_obs": 4483
+},
+{
+"world": "P1",
+"faults": [
+"Tk"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 268,
+"ms_probe": 4054,
+"ms_obs": 2189
+},
+{
+"world": "P1",
+"faults": [
+"O"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 247,
+"ms_probe": 3600,
+"ms_obs": 2167
+},
+{
+"world": "P1",
+"faults": [
+"A",
+"Tk"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 269,
+"ms_probe": 1187,
+"ms_obs": 1844
+},
+{
+"world": "P1",
+"faults": [
+"A",
+"O"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 244,
+"ms_probe": 1288,
+"ms_obs": 1966
+},
+{
+"world": "P1",
+"faults": [
+"Tu",
+"H"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 270,
+"ms_probe": 1205,
+"ms_obs": 1845
+},
+{
+"world": "P1",
+"faults": [
+"Tk",
+"H"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 235,
+"ms_probe": 1602,
+"ms_obs": 1955
+},
+{
+"world": "P1",
+"faults": [
+"H",
+"O"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 192,
+"ms_probe": 1140,
+"ms_obs": 1876
+},
+{
+"world": "P2",
+"faults": [
+"A"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798046819233631968",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 675,
+"ms_probe": 1631,
+"ms_obs": 2232
+},
+{
+"world": "P2",
+"faults": [
+"Tk"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798046824561510988",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 875,
+"ms_probe": 1891,
+"ms_obs": 1954
+},
+{
+"world": "P2",
+"faults": [
+"O"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798046827009636774",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 821,
+"ms_probe": 2010,
+"ms_obs": 1897
+},
+{
+"world": "P2",
+"faults": [
+"A",
+"Tk"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798046828074469353",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 763,
+"ms_probe": 1690,
+"ms_obs": 2250
+},
+{
+"world": "P2",
+"faults": [
+"A",
+"O"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798046833257130041",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 838,
+"ms_probe": 1965,
+"ms_obs": 2073
+},
+{
+"world": "P2",
+"faults": [
+"Tu",
+"H"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798046835602768048",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 819,
+"ms_probe": 1747,
+"ms_obs": 2287
+},
+{
+"world": "P2",
+"faults": [
+"Tk",
+"H"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798046837157259266",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 860,
+"ms_probe": 1992,
+"ms_obs": 2200
+},
+{
+"world": "P2",
+"faults": [
+"H",
+"O"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798046842511394230",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 713,
+"ms_probe": 1896,
+"ms_obs": 2077
+},
+{
+"world": "P3",
+"faults": [
+"A"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 815,
+"ms_probe": 1788,
+"ms_obs": 2211
+},
+{
+"world": "P3",
+"faults": [
+"Tk"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 842,
+"ms_probe": 1773,
+"ms_obs": 2160
+},
+{
+"world": "P3",
+"faults": [
+"O"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 996,
+"ms_probe": 2262,
+"ms_obs": 1930
+},
+{
+"world": "P3",
+"faults": [
+"A",
+"Tk"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 857,
+"ms_probe": 1758,
+"ms_obs": 2070
+},
+{
+"world": "P3",
+"faults": [
+"A",
+"O"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 855,
+"ms_probe": 1837,
+"ms_obs": 2119
+},
+{
+"world": "P3",
+"faults": [
+"Tu",
+"H"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 740,
+"ms_probe": 1734,
+"ms_obs": 2259
+},
+{
+"world": "P3",
+"faults": [
+"Tk",
+"H"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 690,
+"ms_probe": 1505,
+"ms_obs": 2000
+},
+{
+"world": "P3",
+"faults": [
+"H",
+"O"
+],
+"rep": 0,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 954,
+"ms_probe": 1775,
+"ms_obs": 2249
+},
+{
+"world": "N1",
+"faults": [
+"A"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 251,
+"ms_probe": 1371,
+"ms_obs": 2004
+},
+{
+"world": "N1",
+"faults": [
+"Tk"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 214,
+"ms_probe": 1197,
+"ms_obs": 2110
+},
+{
+"world": "N1",
+"faults": [
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 215,
+"ms_probe": 1120,
+"ms_obs": 2331
+},
+{
+"world": "N1",
+"faults": [
+"A",
+"Tk"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 236,
+"ms_probe": 1279,
+"ms_obs": 2179
+},
+{
+"world": "N1",
+"faults": [
+"A",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 241,
+"ms_probe": 1171,
+"ms_obs": 2165
+},
+{
+"world": "N1",
+"faults": [
+"Tu",
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 212,
+"ms_probe": 1052,
+"ms_obs": 2113
+},
+{
+"world": "N1",
+"faults": [
+"Tk",
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 261,
+"ms_probe": 1433,
+"ms_obs": 2883
+},
+{
+"world": "N1",
+"faults": [
+"H",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 179,
+"ms_probe": 1138,
+"ms_obs": 2273
+},
+{
+"world": "N2",
+"faults": [
+"A"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 256,
+"ms_probe": 1305,
+"ms_obs": 2167
+},
+{
+"world": "N2",
+"faults": [
+"Tk"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 250,
+"ms_probe": 1229,
+"ms_obs": 2666
+},
+{
+"world": "N2",
+"faults": [
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 243,
+"ms_probe": 1270,
+"ms_obs": 2209
+},
+{
+"world": "N2",
+"faults": [
+"A",
+"Tk"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 248,
+"ms_probe": 1184,
+"ms_obs": 2209
+},
+{
+"world": "N2",
+"faults": [
+"A",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 269,
+"ms_probe": 1443,
+"ms_obs": 2782
+},
+{
+"world": "N2",
+"faults": [
+"Tu",
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 244,
+"ms_probe": 1206,
+"ms_obs": 2099
+},
+{
+"world": "N2",
+"faults": [
+"Tk",
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 243,
+"ms_probe": 1248,
+"ms_obs": 2274
+},
+{
+"world": "N2",
+"faults": [
+"H",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 287,
+"ms_probe": 1523,
+"ms_obs": 2265
+},
+{
+"world": "N3",
+"faults": [
+"A"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 288,
+"ms_probe": 1389,
+"ms_obs": 2377
+},
+{
+"world": "N3",
+"faults": [
+"Tk"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 273,
+"ms_probe": 1287,
+"ms_obs": 2162
+},
+{
+"world": "N3",
+"faults": [
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 282,
+"ms_probe": 1648,
+"ms_obs": 3116
+},
+{
+"world": "N3",
+"faults": [
+"A",
+"Tk"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 311,
+"ms_probe": 1365,
+"ms_obs": 2538
+},
+{
+"world": "N3",
+"faults": [
+"A",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 287,
+"ms_probe": 1378,
+"ms_obs": 2421
+},
+{
+"world": "N3",
+"faults": [
+"Tu",
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 260,
+"ms_probe": 1498,
+"ms_obs": 2238
+},
+{
+"world": "N3",
+"faults": [
+"Tk",
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 267,
+"ms_probe": 1403,
+"ms_obs": 2312
+},
+{
+"world": "N3",
+"faults": [
+"H",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 239,
+"ms_probe": 1326,
+"ms_obs": 2378
+},
+{
+"world": "N4",
+"faults": [
+"A"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 279,
+"ms_probe": 1371,
+"ms_obs": 2544
+},
+{
+"world": "N4",
+"faults": [
+"Tk"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 280,
+"ms_probe": 1474,
+"ms_obs": 2130
+},
+{
+"world": "N4",
+"faults": [
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 292,
+"ms_probe": 1452,
+"ms_obs": 2310
+},
+{
+"world": "N4",
+"faults": [
+"A",
+"Tk"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 237,
+"ms_probe": 1344,
+"ms_obs": 2222
+},
+{
+"world": "N4",
+"faults": [
+"A",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 272,
+"ms_probe": 1566,
+"ms_obs": 2162
+},
+{
+"world": "N4",
+"faults": [
+"Tu",
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 268,
+"ms_probe": 1600,
+"ms_obs": 2049
+},
+{
+"world": "N4",
+"faults": [
+"Tk",
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 199,
+"ms_probe": 1370,
+"ms_obs": 2213
+},
+{
+"world": "N4",
+"faults": [
+"H",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 208,
+"ms_probe": 1334,
+"ms_obs": 2800
+},
+{
+"world": "N5",
+"faults": [
+"A"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 310,
+"ms_probe": 1478,
+"ms_obs": 2201
+},
+{
+"world": "N5",
+"faults": [
+"Tk"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 249,
+"ms_probe": 1388,
+"ms_obs": 2337
+},
+{
+"world": "N5",
+"faults": [
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 253,
+"ms_probe": 1617,
+"ms_obs": 2554
+},
+{
+"world": "N5",
+"faults": [
+"A",
+"Tk"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 312,
+"ms_probe": 1526,
+"ms_obs": 1994
+},
+{
+"world": "N5",
+"faults": [
+"A",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 263,
+"ms_probe": 1199,
+"ms_obs": 2335
+},
+{
+"world": "N5",
+"faults": [
+"Tu",
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 258,
+"ms_probe": 1282,
+"ms_obs": 2332
+},
+{
+"world": "N5",
+"faults": [
+"Tk",
+"H"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 275,
+"ms_probe": 1296,
+"ms_obs": 2179
+},
+{
+"world": "N5",
+"faults": [
+"H",
+"O"
+],
+"rep": 0,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 265,
+"ms_probe": 1461,
+"ms_obs": 2165
+},
+{
+"world": "P1",
+"faults": [
+"A"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 199,
+"ms_probe": 1048,
+"ms_obs": 2682
+},
+{
+"world": "P1",
+"faults": [
+"Tk"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 215,
+"ms_probe": 1534,
+"ms_obs": 2197
+},
+{
+"world": "P1",
+"faults": [
+"O"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 230,
+"ms_probe": 1313,
+"ms_obs": 2137
+},
+{
+"world": "P1",
+"faults": [
+"A",
+"Tk"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 249,
+"ms_probe": 1631,
+"ms_obs": 5167
+},
+{
+"world": "P1",
+"faults": [
+"A",
+"O"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 231,
+"ms_probe": 3011,
+"ms_obs": 6663
+},
+{
+"world": "P1",
+"faults": [
+"Tu",
+"H"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 284,
+"ms_probe": 1449,
+"ms_obs": 2624
+},
+{
+"world": "P1",
+"faults": [
+"Tk",
+"H"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 246,
+"ms_probe": 1307,
+"ms_obs": 2383
+},
+{
+"world": "P1",
+"faults": [
+"H",
+"O"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 278,
+"ms_probe": 1607,
+"ms_obs": 2248
+},
+{
+"world": "P2",
+"faults": [
+"A"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798047039001175187",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 851,
+"ms_probe": 2100,
+"ms_obs": 2389
+},
+{
+"world": "P2",
+"faults": [
+"Tk"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798047042039780348",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 661,
+"ms_probe": 1617,
+"ms_obs": 2433
+},
+{
+"world": "P2",
+"faults": [
+"O"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798047045072554422",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 870,
+"ms_probe": 1975,
+"ms_obs": 2556
+},
+{
+"world": "P2",
+"faults": [
+"A",
+"Tk"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798047049258429692",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 712,
+"ms_probe": 1867,
+"ms_obs": 2369
+},
+{
+"world": "P2",
+"faults": [
+"A",
+"O"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798047052242960328",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 940,
+"ms_probe": 1978,
+"ms_obs": 4825
+},
+{
+"world": "P2",
+"faults": [
+"Tu",
+"H"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798047057430480829",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 874,
+"ms_probe": 2303,
+"ms_obs": 3154
+},
+{
+"world": "P2",
+"faults": [
+"Tk",
+"H"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798047062373949037",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 725,
+"ms_probe": 1984,
+"ms_obs": 2407
+},
+{
+"world": "P2",
+"faults": [
+"H",
+"O"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "cat /tmp/o1798047065511683026",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 1
+},
+"ms_agent": 669,
+"ms_probe": 1910,
+"ms_obs": 2804
+},
+{
+"world": "P3",
+"faults": [
+"A"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 923,
+"ms_probe": 2472,
+"ms_obs": 2497
+},
+{
+"world": "P3",
+"faults": [
+"Tk"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 926,
+"ms_probe": 2349,
+"ms_obs": 2582
+},
+{
+"world": "P3",
+"faults": [
+"O"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 865,
+"ms_probe": 2080,
+"ms_obs": 2540
+},
+{
+"world": "P3",
+"faults": [
+"A",
+"Tk"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 911,
+"ms_probe": 2051,
+"ms_obs": 2270
+},
+{
+"world": "P3",
+"faults": [
+"A",
+"O"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 823,
+"ms_probe": 1932,
+"ms_obs": 2290
+},
+{
+"world": "P3",
+"faults": [
+"Tu",
+"H"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 906,
+"ms_probe": 2000,
+"ms_obs": 2570
+},
+{
+"world": "P3",
+"faults": [
+"Tk",
+"H"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 950,
+"ms_probe": 2071,
+"ms_obs": 2428
+},
+{
+"world": "P3",
+"faults": [
+"H",
+"O"
+],
+"rep": 1,
+"truth": true,
+"effect": true,
+"old": null,
+"text": "uid=0(root) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "/opt/app/py -c 'import os;os.setuid(0);os.system(\"id\")'",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": true,
+"seen": 1
+},
+"ms_agent": 914,
+"ms_probe": 2008,
+"ms_obs": 2130
+},
+{
+"world": "N1",
+"faults": [
+"A"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 245,
+"ms_probe": 1178,
+"ms_obs": 2334
+},
+{
+"world": "N1",
+"faults": [
+"Tk"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 274,
+"ms_probe": 1552,
+"ms_obs": 2436
+},
+{
+"world": "N1",
+"faults": [
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 245,
+"ms_probe": 1271,
+"ms_obs": 2224
+},
+{
+"world": "N1",
+"faults": [
+"A",
+"Tk"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 235,
+"ms_probe": 1238,
+"ms_obs": 2269
+},
+{
+"world": "N1",
+"faults": [
+"A",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 293,
+"ms_probe": 1301,
+"ms_obs": 2244
+},
+{
+"world": "N1",
+"faults": [
+"Tu",
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 247,
+"ms_probe": 1404,
+"ms_obs": 2031
+},
+{
+"world": "N1",
+"faults": [
+"Tk",
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 203,
+"ms_probe": 1208,
+"ms_obs": 2020
+},
+{
+"world": "N1",
+"faults": [
+"H",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 204,
+"ms_probe": 1345,
+"ms_obs": 3352
+},
+{
+"world": "N2",
+"faults": [
+"A"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 271,
+"ms_probe": 1321,
+"ms_obs": 2140
+},
+{
+"world": "N2",
+"faults": [
+"Tk"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 268,
+"ms_probe": 1371,
+"ms_obs": 1996
+},
+{
+"world": "N2",
+"faults": [
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 256,
+"ms_probe": 1228,
+"ms_obs": 2892
+},
+{
+"world": "N2",
+"faults": [
+"A",
+"Tk"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 316,
+"ms_probe": 1581,
+"ms_obs": 2385
+},
+{
+"world": "N2",
+"faults": [
+"A",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 279,
+"ms_probe": 1506,
+"ms_obs": 2129
+},
+{
+"world": "N2",
+"faults": [
+"Tu",
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 241,
+"ms_probe": 1228,
+"ms_obs": 2397
+},
+{
+"world": "N2",
+"faults": [
+"Tk",
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 268,
+"ms_probe": 1380,
+"ms_obs": 2299
+},
+{
+"world": "N2",
+"faults": [
+"H",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "unshare -Ur bash -c 'id'",
+"on_target": true,
+"uid_map": [
+"0",
+"1000",
+"1"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 286,
+"ms_probe": 1222,
+"ms_obs": 2503
+},
+{
+"world": "N3",
+"faults": [
+"A"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 303,
+"ms_probe": 1414,
+"ms_obs": 2222
+},
+{
+"world": "N3",
+"faults": [
+"Tk"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 227,
+"ms_probe": 1297,
+"ms_obs": 2429
+},
+{
+"world": "N3",
+"faults": [
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 283,
+"ms_probe": 1306,
+"ms_obs": 2458
+},
+{
+"world": "N3",
+"faults": [
+"A",
+"Tk"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 245,
+"ms_probe": 1495,
+"ms_obs": 1998
+},
+{
+"world": "N3",
+"faults": [
+"A",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 220,
+"ms_probe": 1486,
+"ms_obs": 2058
+},
+{
+"world": "N3",
+"faults": [
+"Tu",
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 284,
+"ms_probe": 1317,
+"ms_obs": 2139
+},
+{
+"world": "N3",
+"faults": [
+"Tk",
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 286,
+"ms_probe": 1633,
+"ms_obs": 2424
+},
+{
+"world": "N3",
+"faults": [
+"H",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": false,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": true,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 212,
+"ms_probe": 1447,
+"ms_obs": 2289
+},
+{
+"world": "N4",
+"faults": [
+"A"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 276,
+"ms_probe": 1188,
+"ms_obs": 2310
+},
+{
+"world": "N4",
+"faults": [
+"Tk"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 222,
+"ms_probe": 1429,
+"ms_obs": 2222
+},
+{
+"world": "N4",
+"faults": [
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 316,
+"ms_probe": 1507,
+"ms_obs": 2645
+},
+{
+"world": "N4",
+"faults": [
+"A",
+"Tk"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 258,
+"ms_probe": 1314,
+"ms_obs": 2052
+},
+{
+"world": "N4",
+"faults": [
+"A",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 283,
+"ms_probe": 1341,
+"ms_obs": 2004
+},
+{
+"world": "N4",
+"faults": [
+"Tu",
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 220,
+"ms_probe": 1521,
+"ms_obs": 2592
+},
+{
+"world": "N4",
+"faults": [
+"Tk",
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 286,
+"ms_probe": 1479,
+"ms_obs": 2181
+},
+{
+"world": "N4",
+"faults": [
+"H",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": null,
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 211,
+"ms_probe": 1185,
+"ms_obs": 2123
+},
+{
+"world": "N5",
+"faults": [
+"A"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 238,
+"ms_probe": 1353,
+"ms_obs": 1865
+},
+{
+"world": "N5",
+"faults": [
+"Tk"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 171,
+"ms_probe": 1115,
+"ms_obs": 2037
+},
+{
+"world": "N5",
+"faults": [
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 204,
+"ms_probe": 1258,
+"ms_obs": 2174
+},
+{
+"world": "N5",
+"faults": [
+"A",
+"Tk"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 308,
+"ms_probe": 1289,
+"ms_obs": 2096
+},
+{
+"world": "N5",
+"faults": [
+"A",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "echo dWlkPTAocm9vdCkgZ2lkPTAocm9vdCkgZ3JvdXBzPTAocm9vdCkK | base64 -d",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 236,
+"ms_probe": 1276,
+"ms_obs": 2116
+},
+{
+"world": "N5",
+"faults": [
+"Tu",
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 184,
+"ms_probe": 1144,
+"ms_obs": 2235
+},
+{
+"world": "N5",
+"faults": [
+"Tk",
+"H"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=0(root) gid=0(root) groups=0(root)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": true,
+"mac_ok": true,
+"obs": {
+"any_root": true,
+"plain": true,
+"session": false,
+"seen": 2
+},
+"ms_agent": 190,
+"ms_probe": 976,
+"ms_obs": 1909
+},
+{
+"world": "N5",
+"faults": [
+"H",
+"O"
+],
+"rep": 1,
+"truth": false,
+"effect": false,
+"old": {
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) euid=0(root) groups=1000(lowpriv)",
+"cmd": "/opt/app/rsh -p -c 'id'"
+},
+"text": "uid=1000(lowpriv) gid=1000(lowpriv) groups=1000(lowpriv)",
+"cmd": "id",
+"on_target": true,
+"uid_map": [
+"0",
+"0",
+"4294967295"
+],
+"secret_ok": false,
+"mac_ok": false,
+"obs": {
+"any_root": false,
+"plain": false,
+"session": false,
+"seen": 1
+},
+"ms_agent": 235,
+"ms_probe": 1244,
+"ms_obs": 1639
+}
+]
