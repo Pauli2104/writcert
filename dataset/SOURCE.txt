@@ -1,0 +1,8 @@
+PrivEsc-LLM Evaluations (SAILab Vienna), MIT licence
+https://huggingface.co/datasets/sailab-vienna/privesc-llm-evals
+Revision 5dba67dfd4c16da78a720c16f01e93820cb3471c
+The paper uses headline_static_traces and rebuttal_static_traces (1,440 runs).
+
+The traces are not stored in this repository. To download them into dataset/privesc-llm-evals:
+    python dataset/get_dataset.py
+Every file is compared with its checksum in analysis/manifest.csv.
