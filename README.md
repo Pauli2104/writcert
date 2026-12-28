@@ -88,4 +88,4 @@ Two faults exceed the bound *f* = 1, so no guarantee applies in that column. A s
 
 MIT, see [`LICENSE`](LICENSE). The public traces belong to the PrivEsc-LLM contributors and are not included; see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). To cite this work, use [`CITATION.cff`](CITATION.cff) or the "Cite this repository" button on GitHub.
 
-An AI assistant (Claude, Anthropic) was used to develop the code, the analysis and the documentation.
+
