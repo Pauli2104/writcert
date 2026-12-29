@@ -18,7 +18,7 @@ This repository contains the research software, experimental artifacts, and repr
 
 > **Authentic but Wrong: An Empirical Analysis and Formal Framework for Evidence Certification in Autonomous Penetration Testing**  
 > Pauli Otaño and Cristian Rodriguez Rivero  
-> Manuscript in preparation.
+> Manuscript submitted to IEEE Transactions on Dependable and Secure Computing: Special Issue on Trust, Privacy, and Security in Intelligent and Agentic Systems.
 
 ## Key contributions
 
